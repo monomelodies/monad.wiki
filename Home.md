@@ -4,4 +4,5 @@ Wishlist:
 - HTML5, CSS3, compile using Gulp/Compass
 - WYSIWYG editing with preferably the frontend as the backend
 - Themable with plugins?
+- Bootstrap based
 - Translatable
