@@ -1,1 +1,3 @@
 - add "forgot password" function to login page
+- add subnavigation functionality
+- write Wordpress plugin example
